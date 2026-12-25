@@ -29,15 +29,15 @@ The first start without a license keeps the channels open for five days. A licen
 | Network | `apt` access during installation, then the network used for NDI or SRT |
 | SRT | CPU encoding with libx264, or an Intel GPU with VA-API |
 
-The package includes the NDI 6.4 runtime. The target machine does not need a compiler, the DeckLink SDK, or the NDI SDK.
+The package includes the NDI 6.4 runtime and loads that copy at startup. The target machine does not need a compiler, the DeckLink SDK, or the NDI SDK.
 
 ## Install
 
-Download `velvet-io-1.2.15.tar.gz` from the [releases](https://github.com/Velvet-Circuits/Velvet_IO/releases/latest).
+Download `velvet-io-1.2.16.tar.gz` from the [releases](https://github.com/Velvet-Circuits/Velvet_IO/releases/latest).
 
 ```bash
-tar xf velvet-io-1.2.15.tar.gz
-cd velvet-io-1.2.15
+tar xf velvet-io-1.2.16.tar.gz
+cd velvet-io-1.2.16
 sudo ./install-machine.sh
 ```
 
@@ -61,6 +61,6 @@ To upgrade, install the new archive the same way. The package replaces the previ
 The `.deb` alone is also on the release page, for a machine that already has the runtime libraries and Desktop Video:
 
 ```bash
-sudo apt-get install ./velvet-io_1.2.15_amd64.deb
+sudo apt-get install ./velvet-io_1.2.16_amd64.deb
 sudo systemctl enable --now velvet-io
 ```
