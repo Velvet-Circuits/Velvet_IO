@@ -33,11 +33,11 @@ The package includes the NDI 6.4 runtime and loads that copy at startup. The tar
 
 ## Install
 
-Download `velvet-io-1.2.16.tar.gz` from the [releases](https://github.com/Velvet-Circuits/Velvet_IO/releases/latest).
+Download `velvet-io-1.2.17.tar.gz` from the [releases](https://github.com/Velvet-Circuits/Velvet_IO/releases/latest).
 
 ```bash
-tar xf velvet-io-1.2.16.tar.gz
-cd velvet-io-1.2.16
+tar xf velvet-io-1.2.17.tar.gz
+cd velvet-io-1.2.17
 sudo ./install-machine.sh
 ```
 
@@ -50,6 +50,8 @@ The installer:
 
 The dashboard is at [http://localhost:8080/](http://localhost:8080/). From another computer on the network, use the same port and this machine's IP address.
 
+On a desktop session, open **Velvet IO** from the application menu. That starts the service if needed and opens the dashboard, without a terminal. The notification icon can open the dashboard, start Velvet IO, or quit it.
+
 Service logs:
 
 ```bash
@@ -61,6 +63,6 @@ To upgrade, install the new archive the same way. The package replaces the previ
 The `.deb` alone is also on the release page, for a machine that already has the runtime libraries and Desktop Video:
 
 ```bash
-sudo apt-get install ./velvet-io_1.2.16_amd64.deb
+sudo apt-get install ./velvet-io_1.2.17_amd64.deb
 sudo systemctl enable --now velvet-io
 ```
