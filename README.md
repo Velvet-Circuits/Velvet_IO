@@ -33,11 +33,11 @@ The package includes the NDI 6.4 runtime and loads that copy at startup. The tar
 
 ## Install
 
-Download `velvet-io-1.2.18.tar.gz` from the [releases](https://github.com/Velvet-Circuits/Velvet_IO/releases/latest).
+Download `velvet-io-1.2.19.tar.gz` from the [releases](https://github.com/Velvet-Circuits/Velvet_IO/releases/latest).
 
 ```bash
-tar xf velvet-io-1.2.18.tar.gz
-cd velvet-io-1.2.18
+tar xf velvet-io-1.2.19.tar.gz
+cd velvet-io-1.2.19
 sudo ./install-machine.sh
 ```
 
@@ -63,6 +63,6 @@ To upgrade, install the new archive the same way. The package replaces the previ
 The `.deb` alone is also on the release page, for a machine that already has the runtime libraries and Desktop Video:
 
 ```bash
-sudo apt-get install ./velvet-io_1.2.18_amd64.deb
+sudo apt-get install ./velvet-io_1.2.19_amd64.deb
 sudo systemctl enable --now velvet-io
 ```
